@@ -11,7 +11,7 @@ const navLinks = [
   { name: 'Mujer', href: '/categoria/mujer' },
   { name: 'Colecciones', href: '/colecciones' },
   { name: 'Nuevos', href: '/categoria/nuevos' },
-  { name: 'Sale', href: '/categoria/sale' },
+  { name: 'Contacto', href: '/contacto' },
 ];
 
 export const Header = () => {
